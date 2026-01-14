@@ -37,9 +37,7 @@
 
 ## 📊 GitHub Analytics  
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bankah-junior&show_icons=true&theme=dark&hide_border=true" height="160px"/>
-</div>  
+![Alt](https://repobeats.axiom.co/api/embed/5771fd2c2dd86e02ddf5d04f796b7385de4ddc45.svg "Repobeats analytics image")
 
 ---
 
