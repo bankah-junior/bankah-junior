@@ -6,7 +6,7 @@
 
 ## 🚀 About Me  
 
-- 👨‍💻 **Full-Stack Software Engineer** | MERN, TypeScript, Flutter, PostgreSQL  
+- 👨‍💻 **Full-Stack Software Engineer** | MERN, TypeScript, Java, Flutter, PostgreSQL  
 - 📊 **Fund Manager** | Building algorithmic trading systems with MQL5, Python & Pine Script  
 - 💡 **TechFin Enthusiast** | Creating tools like **FinAssist** to empower traders  
 - 🌱 **Lifelong Learner** | Passionate about automation, scalable systems & financial technology  
@@ -22,6 +22,7 @@
 ![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=for-the-badge&logo=typescript)
 ![React](https://img.shields.io/badge/-React-black?style=for-the-badge&logo=react)
 ![Node.js](https://img.shields.io/badge/-Node.js-black?style=for-the-badge&logo=node.js)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
 ![Flutter](https://img.shields.io/badge/-Flutter-black?style=for-the-badge&logo=flutter)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-black?style=for-the-badge&logo=postgresql)  
 ![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=for-the-badge&logo=mongodb)
