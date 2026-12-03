@@ -40,6 +40,24 @@ I'm a software engineer who lives at the intersection of **technology and financ
 
 ## 🧰 Tech Stack
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-ticker-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-ticker-light.svg" />
+  <img src="./assets/stack-ticker-dark.svg" width="100%" alt="Scrolling ticker of technologies, with how many repos use each" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-heatmap-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-heatmap-light.svg" />
+  <img src="./assets/stack-heatmap-dark.svg" width="100%" alt="Market-style heatmap of my stack: tile size is how many repos use a technology, colour is how recently" />
+</picture>
+
+<sub>Built from a scan of every repository I own — each tile is a technology found in real project files.</sub>
+
+<details>
+<summary><b>🏷️ Prefer badges?</b> — the full stack as a list</summary>
+<br/>
+
 **Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -48,10 +66,6 @@ I'm a software engineer who lives at the intersection of **technology and financ
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![MQL5](https://img.shields.io/badge/MQL5-2E77BC?style=for-the-badge&logo=mql5&logoColor=white)
 ![Pine Script](https://img.shields.io/badge/Pine%20Script-131722?style=for-the-badge&logo=tradingview&logoColor=white)
-
-<details>
-<summary><b>🔍 Explore the full stack</b> — frontend, backend, data, testing &amp; cloud</summary>
-<br/>
 
 **Frontend & Mobile**
 
