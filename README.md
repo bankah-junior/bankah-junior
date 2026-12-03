@@ -25,10 +25,12 @@
 
 I'm a software engineer who lives at the intersection of **technology and finance** — I build scalable full-stack systems and design the automated tools that trade the markets behind them.
 
-- 👨‍💻 &nbsp;**Full-Stack Software Engineer** — designing backend architecture, RBAC systems, and feature-rich platforms with MERN, TypeScript, Java & Flutter
+- 👨‍💻 &nbsp;**Full-Stack Software Engineer** — designing backend architecture, RBAC systems, and microservices with MERN, TypeScript, Java/Spring Boot & Flutter
+- ☁️ &nbsp;**Cloud & DevOps** — shipping on AWS with CloudFormation, CDK, Docker and fully automated CI/CD pipelines
+- 🧪 &nbsp;**Quality Engineering** — API, UI (Playwright), accessibility and data testing, plus a JUnit-style test framework for MQL5
 - 📊 &nbsp;**Quant & Algorithmic Trading** — building Expert Advisors and trading tools in MQL5, Python & Pine Script using market-structure logic
 - 🔐 &nbsp;**Security-Minded Builder** — I engineer systems, then stress-test them with an attacker's mindset ("build it, then try to break it")
-- 💡 &nbsp;**TechFin Enthusiast** — creating tools like **FinAssist** to empower traders and automate workflows
+- 💡 &nbsp;**TechFin Builder** — creating products like **TheTraderDesk**, **Bankah Edge** and **Bankah Alerts** to empower traders and automate workflows
 - 🌱 &nbsp;**Lifelong Learner** — always exploring automation, scalable systems & financial technology
 - ⚡ &nbsp;***"Technology empowers, but innovation inspires."***
 
@@ -50,8 +52,13 @@ I'm a software engineer who lives at the intersection of **technology and financ
 **Frontend & Mobile**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **Backend & APIs**
 
@@ -66,20 +73,34 @@ I'm a software engineer who lives at the intersection of **technology and financ
 ![Swagger / OpenAPI](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Microservices](https://img.shields.io/badge/Microservices-4B5563?style=for-the-badge&logo=apachespark&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-**Databases**
+**Databases & Data**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-**DevOps & Tools**
+**Testing & QA**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![axe](https://img.shields.io/badge/axe%20Accessibility-663399?style=for-the-badge&logo=deque&logoColor=white)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS CDK](https://img.shields.io/badge/AWS%20CDK-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 <!-- ══════════════════════════════════════════════════════════════════ -->
@@ -90,10 +111,30 @@ I'm a software engineer who lives at the intersection of **technology and financ
 
 | Domain | Focus |
 | :-- | :-- |
-| 🖥️ &nbsp;**Backend Engineering** | RBAC architecture, GraphQL APIs, and internal platforms for performance & utilization tracking |
+| 🖥️ &nbsp;**Backend Engineering** | RBAC architecture, GraphQL APIs, Spring Boot microservices, and internal platforms for performance & utilization tracking |
+| ☁️ &nbsp;**Cloud & DevOps** | Highly available AWS VPCs, IAM automation and CI/CD pipelines with CloudFormation, CDK, CodePipeline & ECS |
+| 🧪 &nbsp;**Quality Engineering** | Playwright UI automation, API & accessibility testing, and unit/regression testing for MQL5 Expert Advisors |
 | 🤖 &nbsp;**Algorithmic Trading** | MQL5 Expert Advisors using Break of Structure (BOS) & Change of Character (CHoCH) market-structure logic |
-| 📈 &nbsp;**Trading Tooling** | Bar-replay backtesters, risk-management panels, and broker-simulation engines for MT5 |
+| 📈 &nbsp;**Trading Products** | Trading journals, prop-firm readiness tools, live price alerts, MT5 trade copiers and Telegram signal services |
 | 🔐 &nbsp;**Security Research** | Penetration testing on authorized targets — GraphQL, API & access-control assessments |
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!--                        FEATURED PROJECTS                            -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+| :-- | :-- | :-- |
+| 📒 &nbsp;[**TheTraderDesk**](https://github.com/bankah-junior/TheTraderDesk-releases) | Personal trading journal as a web app and native desktop app with direct MT5 integration | React · Electron · TypeScript |
+| 🧪 &nbsp;[**MQL5 Test Framework**](https://github.com/bankah-junior/Bankah_MQL5_Test_Framework) | JUnit-style testing for MQL5 — suites, rich assertions, mock trade layer, XML reports & code coverage | MQL5 · Python |
+| 🍔 &nbsp;[**Food Delivery Platform**](https://github.com/bankah-junior/food-delivery-platform) | Monolith migrated to 5 microservices with service discovery, async events and fault tolerance | Spring Boot · Eureka · RabbitMQ · Resilience4j · Docker |
+| ✅ &nbsp;[**QA Portfolio**](https://github.com/bankah-junior/qa-portfolio) | End-to-end QA: API testing, UI automation, accessibility audits, SQL validation & offline-sync testing | Playwright · axe · TypeScript · SQL |
+| 🔑 &nbsp;[**Auth Backend**](https://github.com/bankah-junior/auth-backend) | JWT access/refresh tokens, rate limiting, Helmet headers and Swagger docs with full test coverage | Node.js · Express · MongoDB · Jest |
+| ☁️ &nbsp;[**AWS CI/CD Pipeline**](https://github.com/bankah-junior/aws-automated-react-cicd-pipeline) | Automated pipeline from CodePipeline & CodeBuild to ECS/ECR with a multi-stage Docker + Nginx build | AWS · Docker · React |
+| 🌐 &nbsp;[**AWS Networking (VPC)**](https://github.com/bankah-junior/BEM11-Deep_Dive_into_Networking_on_AWS) | Highly available, fault-tolerant and secure VPC defined as code | AWS · CloudFormation |
+| 📰 &nbsp;[**News Companion**](https://github.com/bankah-junior/news_companion) | Forex economic calendar, financial news and market social feed with push notifications | Flutter · Dart |
+| 🏆 &nbsp;[**EC Ranking App**](https://github.com/bankah-junior/ec_ranking_app) | Ranks economic calendar providers by accuracy using a calculated FMI score | Flutter · Dart · MVVM |
 
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <!--                         GITHUB ANALYTICS                            -->
