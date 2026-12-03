@@ -4,11 +4,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&center=true&vCenter=true&width=850&height=90&lines=Hi%2C+I'm+Anthony+Bekoe+Bankah;Full-Stack+Software+Engineer;Building+Systems+%E2%80%A2+Trading+Markets;Where+Tech+%F0%9F%92%BB+Meets+Finance+%F0%9F%92%B0" alt="Typing SVG" />
-
-<p>
-  <em>Engineering robust backend systems by day, building algorithmic trading tools by night.</em>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="Anthony Bekoe Bankah — Full-Stack Software Engineer and Trader" />
+</picture>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=bankah-junior&label=Profile%20Views&color=0e75b6&style=flat-square" alt="profile views" />
@@ -48,6 +48,10 @@ I'm a software engineer who lives at the intersection of **technology and financ
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![MQL5](https://img.shields.io/badge/MQL5-2E77BC?style=for-the-badge&logo=mql5&logoColor=white)
 ![Pine Script](https://img.shields.io/badge/Pine%20Script-131722?style=for-the-badge&logo=tradingview&logoColor=white)
+
+<details>
+<summary><b>🔍 Explore the full stack</b> — frontend, backend, data, testing &amp; cloud</summary>
+<br/>
 
 **Frontend & Mobile**
 
@@ -103,6 +107,8 @@ I'm a software engineer who lives at the intersection of **technology and financ
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+</details>
+
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <!--                        WHAT I'M BUILDING                            -->
 <!-- ══════════════════════════════════════════════════════════════════ -->
@@ -156,6 +162,14 @@ I'm a software engineer who lives at the intersection of **technology and financ
 <img src="https://github-profile-trophy.vercel.app/?username=bankah-junior&theme=onedark&no-frame=true&column=7&margin-w=8" alt="trophies" />
 
 </div>
+
+**Contribution Snake** 🐍
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bankah-junior/bankah-junior/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bankah-junior/bankah-junior/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/bankah-junior/bankah-junior/output/github-snake-dark.svg" width="100%" alt="Snake eating my GitHub contribution graph" />
+</picture>
 
 **Repository Activity**
 
