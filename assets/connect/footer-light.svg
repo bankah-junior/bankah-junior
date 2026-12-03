@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Order filled: let's build something where tech meets finance">
+<title>Order filled — let's build something where tech meets finance</title>
+<defs><clipPath id="type"><rect class="ty" x="30" y="22" width="560" height="26"/></clipPath></defs>
+<style>
+  .ty { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: ty 1.6s steps(48) .3s forwards; }
+  .cur { animation: blink 1s steps(1) infinite; }
+  .pend { animation: out .3s ease-in 2.3s forwards; }
+  .fill { opacity: 0; animation: in .4s ease-out 2.4s forwards; }
+  .msg { opacity: 0; animation: in .6s ease-out 2.7s forwards; }
+  .cd { opacity: 0; animation: grow .35s ease-out forwards; transform-box: fill-box; transform-origin: center bottom; }
+  .sig { opacity: 0; animation: in .8s ease-out 3.8s forwards; }
+  .stamp { opacity: 0; transform-box: fill-box; transform-origin: center; animation: stamp .45s cubic-bezier(.3,1.6,.6,1) 2.4s forwards; }
+  @keyframes ty { to { transform: scaleX(1); } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @keyframes out { to { opacity: 0; } }
+  @keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  @keyframes grow { from { opacity: 0; transform: scaleY(.1); } to { opacity: 1; transform: scaleY(1); } }
+  @keyframes stamp { from { opacity: 0; transform: scale(1.8) rotate(-12deg); } to { opacity: 1; transform: scale(1) rotate(-8deg); } }
+  @media (prefers-reduced-motion: reduce) {
+    .ty, .cur, .pend, .fill, .msg, .cd, .sig, .stamp { animation: none; }
+    .ty { transform: none; } .pend { opacity: 0; } .fill, .msg, .cd, .sig { opacity: 1; }
+    .stamp { opacity: 1; transform: rotate(-8deg); }
+  }
+</style>
+<rect x="1" y="1" width="898" height="148" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-dasharray="6 5"/>
+<g clip-path="url(#type)"><text x="30" y="41" style="font:600 15px Consolas, 'Fira Code', 'Courier New', monospace;fill:#1F2328"><tspan fill="#1A7F37">&gt;</tspan> connect --with anthony --market <tspan fill="#9A6700">"tech × finance"</tspan></text></g>
+<rect class="cur" x="30" y="52" width="9" height="2.5" fill="#1A7F37"/>
+<text x="30" y="78" style="font:600 12px Consolas, 'Fira Code', 'Courier New', monospace;fill:#59636E">ORDER #BNK-0001 · SIDE: COLLAB · STATUS:</text>
+<g class="pend"><text x="334" y="78" style="font:800 12px Consolas, 'Fira Code', 'Courier New', monospace;fill:#9A6700">PENDING…</text></g>
+<g class="fill"><text x="334" y="78" style="font:800 12px Consolas, 'Fira Code', 'Courier New', monospace;fill:#1A7F37">✓ FILLED</text></g>
+<g class="msg"><text x="30" y="112" style="font:700 19px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif;fill:#1F2328">Let’s build something where tech meets finance.</text>
+<text x="30" y="132" style="font:400 12.5px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif;fill:#59636E">Open to collaborations, freelance work and good conversations about code &amp; markets.</text></g>
+<g class="stamp"><rect x="560" y="58" width="104" height="34" rx="6" fill="none" stroke="#1A7F37" stroke-width="2.5"/>
+<text x="612" y="81" text-anchor="middle" style="font:900 15px Consolas, 'Fira Code', 'Courier New', monospace;fill:#1A7F37;letter-spacing:.12em">FILLED</text></g>
+<g class="cd" style="animation-delay:2.90s"><line x1="700" y1="74.0" x2="700" y2="100.4" stroke="#1A7F37" stroke-width="1.6"/><rect x="695" y="80.6" width="10" height="15.4" rx="1" fill="#1A7F37"/></g><g class="cd" style="animation-delay:2.99s"><line x1="720" y1="69.6" x2="720" y2="87.2" stroke="#CF222E" stroke-width="1.6"/><rect x="715" y="80.6" width="10" height="4.4" rx="1" fill="#CF222E"/></g><g class="cd" style="animation-delay:3.08s"><line x1="740" y1="65.2" x2="740" y2="89.4" stroke="#1A7F37" stroke-width="1.6"/><rect x="735" y="69.6" width="10" height="15.4" rx="1" fill="#1A7F37"/></g><g class="cd" style="animation-delay:3.17s"><line x1="760" y1="63.0" x2="760" y2="76.2" stroke="#CF222E" stroke-width="1.6"/><rect x="755" y="69.6" width="10" height="4.4" rx="1" fill="#CF222E"/></g><g class="cd" style="animation-delay:3.26s"><line x1="780" y1="54.2" x2="780" y2="76.2" stroke="#1A7F37" stroke-width="1.6"/><rect x="775" y="58.6" width="10" height="15.4" rx="1" fill="#1A7F37"/></g><g class="cd" style="animation-delay:3.35s"><line x1="800" y1="47.6" x2="800" y2="65.2" stroke="#1A7F37" stroke-width="1.6"/><rect x="795" y="49.8" width="10" height="8.8" rx="1" fill="#1A7F37"/></g><g class="cd" style="animation-delay:3.44s"><line x1="820" y1="45.4" x2="820" y2="60.8" stroke="#CF222E" stroke-width="1.6"/><rect x="815" y="49.8" width="10" height="6.6" rx="1" fill="#CF222E"/></g><g class="cd" style="animation-delay:3.53s"><line x1="840" y1="34.4" x2="840" y2="58.6" stroke="#1A7F37" stroke-width="1.6"/><rect x="835" y="38.8" width="10" height="17.6" rx="1" fill="#1A7F37"/></g>
+<g class="sig"><text x="770" y="128" text-anchor="middle" style="font:italic 600 14px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif;fill:#1F2328">— Anthony Bekoe Bankah</text></g>
+</svg>

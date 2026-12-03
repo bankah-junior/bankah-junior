@@ -183,24 +183,13 @@ I'm a software engineer who lives at the intersection of **technology and financ
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://anthonybekoebankah.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/anthony-bekoe-bankah" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://twitter.com/iambankah" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
-  </a>
-  <a href="https://dev.to/iambankah" target="_blank">
-    <img src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community" />
-  </a>
-  <a href="https://instagram.com/iambankah" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://youtube.com/iambankah" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
+<a href="https://anthonybekoebankah.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect/portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect/portfolio-light.svg" /><img src="./assets/connect/portfolio-dark.svg" width="32%" alt="Portfolio" /></picture></a>
+<a href="https://linkedin.com/in/anthony-bekoe-bankah"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect/linkedin-light.svg" /><img src="./assets/connect/linkedin-dark.svg" width="32%" alt="LinkedIn" /></picture></a>
+<a href="https://twitter.com/iambankah"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect/x-light.svg" /><img src="./assets/connect/x-dark.svg" width="32%" alt="X / Twitter" /></picture></a>
+<br/>
+<a href="https://dev.to/iambankah"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect/dev-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect/dev-light.svg" /><img src="./assets/connect/dev-dark.svg" width="32%" alt="DEV Community" /></picture></a>
+<a href="https://instagram.com/iambankah"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect/instagram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect/instagram-light.svg" /><img src="./assets/connect/instagram-dark.svg" width="32%" alt="Instagram" /></picture></a>
+<a href="https://www.youtube.com/@iambankah"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect/youtube-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/connect/youtube-light.svg" /><img src="./assets/connect/youtube-dark.svg" width="32%" alt="YouTube" /></picture></a>
 </p>
 
 <!-- ══════════════════════════════════════════════════════════════════ -->
@@ -209,8 +198,10 @@ I'm a software engineer who lives at the intersection of **technology and financ
 
 <div align="center">
 
----
-
-✨ &nbsp;*Exploring the edge of Tech + Finance — one repo at a time.* &nbsp;🚀
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/connect/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/connect/footer-light.svg" />
+  <img src="./assets/connect/footer-dark.svg" width="100%" alt="Order filled: let's build something where tech meets finance. Anthony Bekoe Bankah" />
+</picture>
 
 </div>

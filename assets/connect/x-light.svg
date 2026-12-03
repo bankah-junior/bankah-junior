@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="72" viewBox="0 0 280 72" role="img" aria-label="X / Twitter: follow">
+<title>X / Twitter — Follow</title>
+<defs>
+  <linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#F58529"/><stop offset=".45" stop-color="#DD2A7B"/><stop offset=".75" stop-color="#8134AF"/><stop offset="1" stop-color="#515BD4"/></linearGradient>
+  <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="bc"><rect x="1" y="1" width="278" height="70" rx="12"/></clipPath>
+</defs>
+<style>
+  .sh { transform: translateX(-120px); animation: sh 4.2s ease-in-out 1.40s infinite; }
+  .dot { animation: dot 1.6s ease-in-out 1.40s infinite; }
+  .in { opacity: 0; animation: in .5s ease-out 0.34s forwards; }
+  @keyframes sh { 0% { transform: translateX(-120px); } 35%, 100% { transform: translateX(320px); } }
+  @keyframes dot { 50% { opacity: .3; } }
+  @keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .sh, .dot { animation: none; } .sh { opacity: 0; } .in { animation: none; opacity: 1; } }
+</style>
+<g class="in">
+<rect x="1" y="1" width="278" height="70" rx="12" fill="#F6F8FA" stroke="#D0D7DE"/>
+<rect x="1" y="1" width="4" height="70" fill="#1F2328" clip-path="url(#bc)"/>
+<rect x="12" y="12" width="48" height="48" rx="11" fill="#000000" stroke="#D0D7DE"/>
+<path d="M25 24 H31.5 L47 48 H40.5 Z" fill="#fff"/><path d="M46 24 L38 33.2 M34 37.8 L26 48" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+<text x="74" y="32" style="font:700 15.5px 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif;fill:#1F2328">X / Twitter</text>
+<text x="74" y="53" style="font:700 12px Consolas, 'Fira Code', 'Courier New', monospace;fill:#1F2328;letter-spacing:.08em">▸ FOLLOW</text>
+<rect x="220" y="26" width="46" height="20" rx="10" fill="none" stroke="#1A7F37" stroke-opacity=".55"/>
+<circle class="dot" cx="231" cy="36" r="3.5" fill="#1A7F37"/>
+<text x="239" y="40" style="font:700 9.5px Consolas, 'Fira Code', 'Courier New', monospace;fill:#1A7F37">OPEN</text>
+<g clip-path="url(#bc)"><rect class="sh" x="0" y="0" width="90" height="72" fill="url(#sh)"/></g>
+</g>
+</svg>
