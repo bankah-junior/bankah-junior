@@ -1,0 +1,48 @@
+name: Build Dev Terminal analytics
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # daily at 00:30 UTC
+  push:
+    branches: [main]
+    paths:
+      - scripts/build_analytics.py
+      - .github/workflows/analytics.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dev-terminal
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build analytics panel
+        env:
+          # Optional: a STATS_TOKEN secret (read-only PAT) also counts commit
+          # times from private repos in the sessions panel.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/build_analytics.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/analytics-dark.svg assets/analytics-light.svg
+          if git diff --cached --quiet; then
+            echo "Analytics already up to date."
+          else
+            git commit -m "Update Dev Terminal analytics"
+            git push
+          fi

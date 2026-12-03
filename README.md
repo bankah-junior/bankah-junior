@@ -162,32 +162,19 @@ I'm a software engineer who lives at the intersection of **technology and financ
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg" />
+  <img src="./assets/analytics-dark.svg" width="100%" alt="Dev Terminal: GitHub activity over the last 52 weeks as a quote board, weekly contribution candles and commit sessions" />
+</picture>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=bankah-junior&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" alt="stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bankah-junior&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=bankah-junior&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=bankah-junior&theme=onedark&no-frame=true&column=7&margin-w=8" alt="trophies" />
-
-</div>
-
-**Contribution Snake** 🐍
+<sub>Rebuilt daily from the GitHub API · candles = 7-day rolling contributions per week · sessions in UTC</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bankah-junior/bankah-junior/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bankah-junior/bankah-junior/output/github-snake.svg" />
   <img src="https://raw.githubusercontent.com/bankah-junior/bankah-junior/output/github-snake-dark.svg" width="100%" alt="Snake eating my GitHub contribution graph" />
 </picture>
-
-**Repository Activity**
-
-![Repobeats analytics](https://repobeats.axiom.co/api/embed/5771fd2c2dd86e02ddf5d04f796b7385de4ddc45.svg "Repobeats analytics image")
 
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <!--                            CONNECT                                  -->
