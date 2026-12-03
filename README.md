@@ -23,6 +23,14 @@
 
 ## 🧭 About Me
 
+> **Software engineer by day, trader by night.** I build full-stack systems — and the tools that trade the markets behind them.
+
+`Full-Stack` · `Cloud & DevOps` · `QA` · `Algo Trading` · `Security` · `TechFin`
+
+<details>
+<summary><b>📄 Read the full prospectus</b></summary>
+<br/>
+
 I'm a software engineer who lives at the intersection of **technology and finance** — I build scalable full-stack systems and design the automated tools that trade the markets behind them.
 
 - 👨‍💻 &nbsp;**Full-Stack Software Engineer** — designing backend architecture, RBAC systems, and microservices with MERN, TypeScript, Java/Spring Boot & Flutter
@@ -33,6 +41,8 @@ I'm a software engineer who lives at the intersection of **technology and financ
 - 💡 &nbsp;**TechFin Builder** — creating products like **TheTraderDesk**, **Bankah Edge** and **Bankah Alerts** to empower traders and automate workflows
 - 🌱 &nbsp;**Lifelong Learner** — always exploring automation, scalable systems & financial technology
 - ⚡ &nbsp;***"Technology empowers, but innovation inspires."***
+
+</details>
 
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <!--                           TECH STACK                                -->
@@ -129,6 +139,12 @@ I'm a software engineer who lives at the intersection of **technology and financ
 
 ## 🔭 What I'm Building
 
+**6 open positions** across tech & markets: 🖥️ Backend · ☁️ Cloud · 🧪 QA · 🤖 Algo Trading · 📈 Trading Products · 🔐 Security
+
+<details>
+<summary><b>📈 View open positions</b></summary>
+<br/>
+
 | Domain | Focus |
 | :-- | :-- |
 | 🖥️ &nbsp;**Backend Engineering** | RBAC architecture, GraphQL APIs, Spring Boot microservices, and internal platforms for performance & utilization tracking |
@@ -138,23 +154,32 @@ I'm a software engineer who lives at the intersection of **technology and financ
 | 📈 &nbsp;**Trading Products** | Trading journals, prop-firm readiness tools, live price alerts, MT5 trade copiers and Telegram signal services |
 | 🔐 &nbsp;**Security Research** | Penetration testing on authorized targets — GraphQL, API & access-control assessments |
 
+</details>
+
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <!--                        FEATURED PROJECTS                            -->
 <!-- ══════════════════════════════════════════════════════════════════ -->
 
 ## 🚀 Featured Projects
 
+- 📒 &nbsp;[**TheTraderDesk**](https://github.com/bankah-junior/TheTraderDesk-releases) — trading journal for web & desktop, synced with MT5 &nbsp;`React` `Electron`
+- 🧪 &nbsp;[**MQL5 Test Framework**](https://github.com/bankah-junior/Bankah_MQL5_Test_Framework) — JUnit-style testing for Expert Advisors &nbsp;`MQL5` `Python`
+- 🍔 &nbsp;[**Food Delivery Platform**](https://github.com/bankah-junior/food-delivery-platform) — monolith → 5 Spring Boot microservices &nbsp;`Spring` `RabbitMQ` `Docker`
+
+<details>
+<summary><b>🗂️ View the full watchlist</b> — 6 more projects</summary>
+<br/>
+
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| 📒 &nbsp;[**TheTraderDesk**](https://github.com/bankah-junior/TheTraderDesk-releases) | Personal trading journal as a web app and native desktop app with direct MT5 integration | React · Electron · TypeScript |
-| 🧪 &nbsp;[**MQL5 Test Framework**](https://github.com/bankah-junior/Bankah_MQL5_Test_Framework) | JUnit-style testing for MQL5 — suites, rich assertions, mock trade layer, XML reports & code coverage | MQL5 · Python |
-| 🍔 &nbsp;[**Food Delivery Platform**](https://github.com/bankah-junior/food-delivery-platform) | Monolith migrated to 5 microservices with service discovery, async events and fault tolerance | Spring Boot · Eureka · RabbitMQ · Resilience4j · Docker |
 | ✅ &nbsp;[**QA Portfolio**](https://github.com/bankah-junior/qa-portfolio) | End-to-end QA: API testing, UI automation, accessibility audits, SQL validation & offline-sync testing | Playwright · axe · TypeScript · SQL |
 | 🔑 &nbsp;[**Auth Backend**](https://github.com/bankah-junior/auth-backend) | JWT access/refresh tokens, rate limiting, Helmet headers and Swagger docs with full test coverage | Node.js · Express · MongoDB · Jest |
 | ☁️ &nbsp;[**AWS CI/CD Pipeline**](https://github.com/bankah-junior/aws-automated-react-cicd-pipeline) | Automated pipeline from CodePipeline & CodeBuild to ECS/ECR with a multi-stage Docker + Nginx build | AWS · Docker · React |
 | 🌐 &nbsp;[**AWS Networking (VPC)**](https://github.com/bankah-junior/BEM11-Deep_Dive_into_Networking_on_AWS) | Highly available, fault-tolerant and secure VPC defined as code | AWS · CloudFormation |
 | 📰 &nbsp;[**News Companion**](https://github.com/bankah-junior/news_companion) | Forex economic calendar, financial news and market social feed with push notifications | Flutter · Dart |
 | 🏆 &nbsp;[**EC Ranking App**](https://github.com/bankah-junior/ec_ranking_app) | Ranks economic calendar providers by accuracy using a calculated FMI score | Flutter · Dart · MVVM |
+
+</details>
 
 <!-- ══════════════════════════════════════════════════════════════════ -->
 <!--                         GITHUB ANALYTICS                            -->
