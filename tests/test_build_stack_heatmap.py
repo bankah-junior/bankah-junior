@@ -1,6 +1,7 @@
 import unittest
 from datetime import datetime, timezone
 from xml.etree import ElementTree
+from unittest.mock import patch
 
 from scripts import build_stack_heatmap
 
@@ -25,6 +26,17 @@ class StackHeatmapTests(unittest.TestCase):
 
         self.assertNotIn(("LANGUAGES", "JavaScript"), found)
         self.assertIn(("BACKEND & APIs", "Node.js"), found)
+
+    def test_empty_repository_tree_is_skipped_but_other_conflicts_fail(self):
+        repo = {"owner": {"login": "example"}, "name": "empty", "default_branch": "main"}
+        empty_error = build_stack_heatmap.GitHubAPIError(409, "Git Repository is empty.")
+        with patch.object(build_stack_heatmap, "api_json", side_effect=empty_error):
+            self.assertEqual(build_stack_heatmap.repository_tree(repo), [])
+
+        conflict = build_stack_heatmap.GitHubAPIError(409, "Conflict")
+        with patch.object(build_stack_heatmap, "api_json", side_effect=conflict):
+            with self.assertRaises(build_stack_heatmap.GitHubAPIError):
+                build_stack_heatmap.repository_tree(repo)
 
     def test_rendered_themes_are_valid_svg(self):
         now = datetime(2026, 12, 23, tzinfo=timezone.utc)

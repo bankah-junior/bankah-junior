@@ -87,6 +87,14 @@ MANIFESTS = {
 CATEGORIES = list(dict.fromkeys(item[0] for item in TECH))
 
 
+class GitHubAPIError(RuntimeError):
+    def __init__(self, status, message):
+        self.status = status
+        self.message = message
+        detail = f": {message}" if message else ""
+        super().__init__(f"GitHub API returned HTTP {status}{detail}")
+
+
 def api_json(url):
     if not TOKEN:
         sys.exit("Set GITHUB_TOKEN (or GH_TOKEN) to call the GitHub API")
@@ -103,7 +111,11 @@ def api_json(url):
         with urllib.request.urlopen(request, timeout=45) as response:
             return json.loads(response.read())
     except urllib.error.HTTPError as error:
-        raise RuntimeError(f"GitHub API returned HTTP {error.code}") from error
+        try:
+            message = json.loads(error.read()).get("message", "")
+        except (json.JSONDecodeError, AttributeError):
+            message = ""
+        raise GitHubAPIError(error.code, message) from error
 
 
 def owned_repositories():
@@ -124,7 +136,12 @@ def repository_tree(repo):
     owner = urllib.parse.quote(repo["owner"]["login"], safe="")
     name = urllib.parse.quote(repo["name"], safe="")
     branch = urllib.parse.quote(repo["default_branch"], safe="")
-    tree = api_json(f"{API}/repos/{owner}/{name}/git/trees/{branch}?recursive=1")
+    try:
+        tree = api_json(f"{API}/repos/{owner}/{name}/git/trees/{branch}?recursive=1")
+    except GitHubAPIError as error:
+        if error.status == 409 and error.message == "Git Repository is empty.":
+            return []
+        raise
     if tree.get("truncated"):
         raise RuntimeError("GitHub returned a truncated file tree; refusing to publish partial results")
     return tree["tree"]
