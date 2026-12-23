@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - scripts/build_analytics.py
+      - scripts/build_stack_heatmap.py
       - .github/workflows/analytics.yml
   workflow_dispatch:
 
@@ -30,19 +31,25 @@ jobs:
 
       - name: Build analytics panel
         env:
-          # Optional: a STATS_TOKEN secret (read-only PAT) also counts commit
-          # times from private repos in the sessions panel.
+          # Optional STATS_TOKEN grants private-repo access for both panels.
           GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: python scripts/build_analytics.py
+
+      - name: Build Stack heatmap
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/build_stack_heatmap.py
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/analytics-dark.svg assets/analytics-light.svg
+          git add \
+            assets/analytics-dark.svg assets/analytics-light.svg \
+            assets/stack-heatmap-dark.svg assets/stack-heatmap-light.svg
           if git diff --cached --quiet; then
-            echo "Analytics already up to date."
+            echo "Analytics and stack heatmap already up to date."
           else
-            git commit -m "Update Dev Terminal analytics"
+            git commit -m "Update Dev Terminal analytics and stack heatmap"
             git push
           fi
