@@ -56,14 +56,6 @@ I'm a software engineer who lives at the intersection of **technology and financ
   <img src="./assets/stack-ticker-dark.svg" width="100%" alt="Scrolling ticker of technologies, with how many repos use each" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-heatmap-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-heatmap-light.svg" />
-  <img src="./assets/stack-heatmap-dark.svg" width="100%" alt="Market-style heatmap of my stack: tile size is how many repos use a technology, colour is how recently" />
-</picture>
-
-<sub>Built from a scan of every repository I own — each tile is a technology found in real project files.</sub>
-
 <details>
 <summary><b>🏷️ Prefer badges?</b> — the full stack as a list</summary>
 <br/>
